@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Vync rupo.cc</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a, #1a0000);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            animation: bgPulse 10s infinite alternate;
+        }
+        @keyframes bgPulse {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+        .container {
+            background: rgba(17, 0, 0, 0.8);
+            border: 2px solid #b30000;
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+            width: 450px;
+            box-shadow: 0 0 50px #ff0000, 0 0 100px #b30000;
+            transform: scale(0);
+            animation: fadeInScale 1s forwards;
+        }
+        @keyframes fadeInScale {
+            to {transform: scale(1);}
+        }
+        h1 {
+            color: #ff1a1a;
+            font-size: 32px;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px #ff0000, 0 0 20px #b30000;
+            animation: textGlow 2s infinite alternate;
+        }
+        @keyframes textGlow {
+            from {text-shadow: 0 0 10px #ff0000, 0 0 20px #b30000;}
+            to {text-shadow: 0 0 20px #ff4d4d, 0 0 40px #ff0000;}
+        }
+        p {
+            font-size: 16px;
+            opacity: 0.9;
+            animation: fadeText 2s ease-in-out infinite alternate;
+        }
+        @keyframes fadeText {
+            from {opacity: 0.7;}
+            to {opacity: 1;}
+        }
+        .btn {
+            margin-top: 30px;
+            background: #b30000;
+            color: #fff;
+            text-decoration: none;
+            padding: 16px 30px;
+            display: inline-block;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.4s;
+            box-shadow: 0 0 10px #ff0000;
+        }
+        .btn:hover {
+            background: #ff0000;
+            box-shadow: 0 0 20px #ff1a1a, 0 0 40px #b30000;
+            transform: scale(1.1) rotate(-2deg);
+        }
+        /* Particle animation */
+        .particle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #ff0000;
+            border-radius: 50%;
+            animation: float 5s linear infinite;
+            opacity: 0.7;
+        }
+        @keyframes float {
+            0% {transform: translateY(0) translateX(0); opacity: 0.5;}
+            50% {transform: translateY(-500px) translateX(200px); opacity: 1;}
+            100% {transform: translateY(-1000px) translateX(-200px); opacity: 0.5;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Download Vync rupo.cc</h1>
+        <p>Download Vync rupo.cc here, this is the official site, always download from here</p>
+        <a class="btn" href="https://raw.githubusercontent.com/Vync-Sub/Vync-/refs/heads/main/Vync.zip" download>Download</a>
+    </div>
+
+    <script>
+        // Criar partículas animadas
+        for(let i=0;i<50;i++){
+            let particle = document.createElement('div');
+            particle.classList.add('particle');
+            particle.style.left = Math.random() * window.innerWidth + 'px';
+            particle.style.top = Math.random() * window.innerHeight + 'px';
+            particle.style.animationDuration = 3 + Math.random() * 7 + 's';
+            particle.style.width = 4 + Math.random() * 8 + 'px';
+            particle.style.height = particle.style.width;
+            document.body.appendChild(particle);
+        }
+    </script>
+</body>
+</html>
